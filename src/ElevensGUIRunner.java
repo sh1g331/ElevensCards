@@ -129,15 +129,15 @@ public class ElevensGUIRunner extends JFrame {
         //
         // Step 4: Ask the board if this is a legal move:
 
-        ArrayList<Cards> chosen = new ArrayList<Cards>();
+        ArrayList<Cards> chosen = new ArrayList<Cards>(); //empties everything
         ArrayList<Integer> selectedIndexes = new ArrayList<Integer>();
         for (int i = 0; i < selected.length; i++) {
             if (selected[i]) {
-                chosen.add(board.get(i));
+                chosen.add(board.get(i)); //get the chosen card objects
                 selectedIndexes.add(i);
             }
         }
-        if (chosen.size()==0) {
+        if (chosen.size()==0) { //no cards
             JOptionPane.showMessageDialog(this, "Please select cards to replace!");
             return;
         }

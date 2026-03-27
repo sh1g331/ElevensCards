@@ -4,7 +4,7 @@ import java.util.ArrayList;
 public class Logic {
     public static ArrayList<Cards> deck;
     public static int prog;
-    public static ArrayList<Cards> board;
+    public static ArrayList<Cards> board; //public for a purpose. public so gui runner can access it
 
 
     public static void initialize(){
