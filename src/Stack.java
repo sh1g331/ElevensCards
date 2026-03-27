@@ -12,7 +12,7 @@ public class Stack {
                 deck.add(card);
             }
         }
-        shuffleCards(deck);
+        shuffleCards(deck);//shuffles the card stack so its new
         return deck;
     }
     public static void shuffleCards(ArrayList<Cards> deck){ //swaps random cards
